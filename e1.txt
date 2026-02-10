@@ -1,0 +1,1 @@
+This is the sample of pushing file to github through git.
