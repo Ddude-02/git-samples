@@ -1,1 +1,2 @@
 This is the sample of pushing file to github through git.
+Now create a merge conflicts 
